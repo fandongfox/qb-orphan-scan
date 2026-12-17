@@ -20,27 +20,36 @@
 
 ---
 
-## 安装
+## 下载安装
 
-### 方式一：下载源码（推荐）
+### 方式一：绿色版 zip（普通用户推荐，免装 Python）
+
+到 [Releases 页面](https://github.com/fandongfox/qb-orphan-scan/releases/latest) 下载：
+
+| 文件 | 适合谁 |
+|---|---|
+| **`qb-orphan-scan-win-green.zip`** | **Windows 用户，推荐**。已内嵌 Python，解压双击即用，**不用装 Python、不用联网** |
+| `qb-orphan-scan-source.zip` | 想看源码 / 非 Windows 平台 |
+
+解压到任意目录（**别放 `C:\Windows` 或 `C:\Program Files`**，会撞权限），双击 `一键扫描.bat` 即可。
+
+### 方式二：git clone 源码（开发者）
+
+需要本机有 Python 3.8+（无需 `pip install`，全是标准库）：
 
 ```bash
 git clone https://github.com/fandongfox/qb-orphan-scan.git
 cd qb-orphan-scan
 ```
 
-Windows 用户双击 `一键扫描.bat`；macOS / Linux 用户运行 `bash scan.sh`。
-程序自带 Python 探测：系统装了 Python 3.8+ 直接用；没有的话 Windows 版会自动下载一份便携版到本目录 `python\`（约 10MB，仅首次联网）。
+Windows 双击 `一键扫描.bat`；macOS / Linux 运行 `bash scan.sh`。
+Windows 版若没装 Python，会自动下载一份便携版到本目录 `python\`（约 10MB，仅首次联网）。
 
 也可以手动启动：
 
 ```bash
 python qb_orphan_web.py        # 浏览器打开 http://127.0.0.1:18100/
 ```
-
-### 方式二：Python 包
-
-需要 Python 3.8+，无需 `pip install`（全部是标准库）。
 
 ---
 
