@@ -1,0 +1,17 @@
+# 运行时隐私文件（含 qB 账号密码，绝不入库）
+.qb_orphan_config.json
+
+# 扫描报告（含本机完整路径）
+qb_orphan_report.html
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 自动下载的 Python 便携版
+python/
+
+# 日志与临时文件
+*.log
+*.tmp
+_qbo_err.txt
